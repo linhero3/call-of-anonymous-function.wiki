@@ -36,6 +36,3 @@ Welcome to the call-of-anonymous-function wiki!
 ` ( function(){console.log("Hello")} ) ();`  
 ` ( function(){console.log("Hello")}() );`  
 
-如下是各种将函数声明转为函数表达式的方法的性能测试结果  
-
-![](C:\Users\d00357713.CHINA\Desktop\perf.PNG)
